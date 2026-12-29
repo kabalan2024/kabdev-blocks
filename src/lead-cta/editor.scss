@@ -1,0 +1,23 @@
+/**
+ * Editor-only styles for the Lead CTA Card.
+ */
+.wp-block-kabdev-lead-cta.is-layout-split {
+	@media (min-width: 782px) {
+		grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+	}
+}
+
+.wp-block-kabdev-lead-cta__media-placeholder.components-button {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	border: 1px dashed currentcolor;
+	border-radius: 12px;
+	opacity: 0.6;
+
+	&:hover {
+		opacity: 1;
+	}
+}

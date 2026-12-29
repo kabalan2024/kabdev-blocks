@@ -1,0 +1,18 @@
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build output (attach the built zip to a GitHub release instead)
+/build/
+*.zip
+
+# Logs and caches
+npm-debug.log*
+.phpcs.cache
+.eslintcache
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

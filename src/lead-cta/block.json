@@ -1,0 +1,108 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kabdev/lead-cta",
+	"version": "1.0.0",
+	"title": "Lead CTA Card",
+	"category": "design",
+	"icon": "megaphone",
+	"description": "A conversion-focused call-to-action card with an eyebrow label, trust line and optional image. Built for consultation, lead-magnet and enrollment offers.",
+	"keywords": [ "cta", "call to action", "lead", "conversion", "banner" ],
+	"textdomain": "kabdev-blocks",
+	"attributes": {
+		"eyebrow": {
+			"type": "string",
+			"source": "html",
+			"selector": ".wp-block-kabdev-lead-cta__eyebrow"
+		},
+		"trustText": {
+			"type": "string",
+			"source": "html",
+			"selector": ".wp-block-kabdev-lead-cta__trust"
+		},
+		"showTrust": {
+			"type": "boolean",
+			"default": true
+		},
+		"layout": {
+			"type": "string",
+			"enum": [ "stacked", "split" ],
+			"default": "stacked"
+		},
+		"contentAlign": {
+			"type": "string",
+			"enum": [ "left", "center" ],
+			"default": "left"
+		},
+		"mediaId": {
+			"type": "number"
+		},
+		"mediaUrl": {
+			"type": "string",
+			"source": "attribute",
+			"selector": "img",
+			"attribute": "src"
+		},
+		"mediaAlt": {
+			"type": "string",
+			"source": "attribute",
+			"selector": "img",
+			"attribute": "alt",
+			"default": ""
+		},
+		"accentColor": {
+			"type": "string"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"html": false,
+		"color": {
+			"background": true,
+			"text": true,
+			"link": true,
+			"gradients": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true,
+			"blockGap": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"width": true,
+			"style": true
+		},
+		"shadow": true
+	},
+	"styles": [
+		{ "name": "elevated", "label": "Elevated", "isDefault": true },
+		{ "name": "outline", "label": "Outline" },
+		{ "name": "minimal", "label": "Minimal" }
+	],
+	"example": {
+		"attributes": {
+			"eyebrow": "Free 30-minute call",
+			"trustText": "No commitment. Reply within one business day."
+		},
+		"innerBlocks": [
+			{
+				"name": "core/heading",
+				"attributes": { "level": 2, "content": "Is your website losing leads?" }
+			},
+			{
+				"name": "core/paragraph",
+				"attributes": { "content": "Get a quick audit of speed, forms and tracking, with a prioritised fix list." }
+			}
+		]
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}
